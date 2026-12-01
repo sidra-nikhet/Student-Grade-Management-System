@@ -19,7 +19,6 @@ The Student Grade Management System is a desktop application built using Python,
 
 ## 🛠️ Technologies Used
 
- ## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
