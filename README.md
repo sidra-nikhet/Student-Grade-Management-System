@@ -1,75 +1,98 @@
-# Student Grade Management System 🎓
+# 🎓 Student Grade Management System
 
-A Python-based Student Grade Management System developed as part of a 10-Day Project Challenge.
+A Python-based GUI application designed to manage student records, marks, grades, and academic information efficiently. Developed as part of a **10-Day Project Challenge** to practice Python GUI development and database integration.
 
-## About the Project
+## 📌 About the Project
 
-This project is a GUI-based application designed to manage student records, store marks, calculate grades, and generate report cards.
+The Student Grade Management System is a desktop application built using Python, Tkinter, and SQLite. It provides a graphical interface for managing student information, recording marks, calculating grades, and maintaining student records in a database.
 
-## Features
+## ✨ Features
 
-- Student Registration
-- Student Search
-- Update Student Details
-- Delete Student Records
-- Marks Entry
-- SQLite Database Integration
-- Total Marks Calculation
-- Percentage Calculation
-- Grade Calculation
-- Pass/Fail Result
-- Report Card Generation
+- 👤 Student Registration
+- 🔍 Student Search
+- ✏️ Update Student Details
+- 🗑️ Delete Student Records
+- 📝 Marks Entry
+- 📊 Grade Calculation
+- 🗄️ SQLite Database Integration
+- 🖥️ User-Friendly GUI
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- Python
-- Tkinter
-- SQLite
-- VS Code
+ ## 🛠️ Technologies Used
 
-## Subjects
+| Technology | Purpose |
+|---|---|
+| Python | Core Programming Language |
+| Tkinter | Graphical User Interface |
+| SQLite | Database Management |
+| SQL | Database Operations |
 
-- Python
-- DBMS
-- Mathematics
+## 📂 Project Structure
 
-## Grading System
+```text
+Student-Grade-Management-System/
+│
+├── main.py
+├── registration.py
+├── database.py
+├── marks_entry.py
+├── grade_calculation.py
+├── subject.py
+├── update_del.py
+├── final_project.py
+├── subject.py
+└── README.md
+```
 
- Percentage     Grade 
 
-  90% and above   A+ 
-  80% and above   A 
-  70% and above   B 
-  60% and above   C 
-  50% and above   D 
-  Below 50%       F 
+## 🚀 How to Run
 
-## 10-Day Project Challenge
- 
-  Day          Module 
+### 1. Clone the repository
 
-  Day 1  GUI Window Creation 
-  Day 2  Student Registration 
-  Day 3  Subject Management 
-  Day 4  Marks Entry 
-  Day 5  Grade Calculation 
-  Day 6  SQLite Database 
-  Day 7 Student Search 
-  Day 8  Update & Delete Records 
-  Day 9  Report Card Generator 
-  Day 10  Final Project Integration 
+bash
+git clone https://github.com/sidra-nikhet/Student-Grade-Management-System.git
 
-## Learning Outcomes
 
-- Python GUI Development
-- Tkinter Widgets
-- Functions and Event Handling
-- Database Connectivity
-- SQL CRUD Operations
-- Input Validation
-- Grade Calculation
-- Project Integration
+### 2. Open the project folder
 
-## Developer
+bash
+cd Student-Grade-Management-System
 
-Developed as part of a 10-Day Python Project Challenge to improve programming and project development skills.
+
+### 3. Run the application
+
+bash
+python main.py
+
+
+## 🎯 Project Goals
+
+- Practice Python programming
+- Understand GUI development using Tkinter
+- Learn database connectivity with SQLite
+- Implement student record management
+- Improve problem-solving skills
+- Build a practical desktop application
+
+## 📚 Learning Journey
+
+This project was developed as a 10-Day Project Challenge, with each day focused on building and improving different parts of the Student Grade Management System.
+
+## 👩‍💻 Author
+
+Sidra Nikhet
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!# 🎓 Student Grade Management System
+
+
+
+
+
+
+
+
+
+
